@@ -1,19 +1,19 @@
 {
-  "name": "tp2",
+  "name": "tp2et",
   "version": "1.0.0",
   "description": "",
   "keywords": [
     "npm"
   ],
-  "homepage": "https://github.com/vipin08/test-tp2#readme",
+  "homepage": "https://github.com/strom08/test-tp2#readme",
   "bugs": {
-    "url": "https://github.com/vipin08/test-tp2/issues"
+    "url": "https://github.com/strom08/test-tp2/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vipin08/test-tp2.git"
+    "url": "git+https://github.com/strom08/test-tp2.git"
   },
-  "license": "ISC",
+  "license": "Apache-2.0",
   "author": "",
   "type": "module",
   "main": "index.js",
